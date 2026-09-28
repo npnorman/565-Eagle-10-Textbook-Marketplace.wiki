@@ -14,6 +14,10 @@ High-level description of requirements with no implementation details
 
 * Z
 
+# Requirements Creation
+1. Use the requirements format to make a GitHub Issue
+2. Link a branch to the Issue before starting work on that branch
+
 # Requirements Validation Steps
 (Discuss Requirements at weekly meetings)
 1. Whether in person or online, make a GH issue with the requirements format completed
