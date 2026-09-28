@@ -12,8 +12,7 @@ High-level description of requirements with no implementation details
 
 (WHAT) Implementation:
 
-* Use GitHub Actions Workflows to automate metric collection
-* Use /metrics branch to store with helper python scripts
+* Z
 
 # Requirements Validation Steps
 (Discuss Requirements at weekly meetings)
