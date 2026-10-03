@@ -28,3 +28,12 @@ High-level description of requirements with no implementation details
 1. If an assumption is found,
 2. Bring the assumption up in the "requirements" Discord channel
 3. A decision should be made, update the Issue to reflect the changes or lack of changes
+
+## Template for New Issues
+**Stakeholder(s):**
+
+**Requirements:**
+- Functional:
+- Nonfunctional:
+
+**Implementation:**
