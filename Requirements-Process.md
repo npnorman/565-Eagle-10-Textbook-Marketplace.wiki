@@ -9,6 +9,7 @@ High-level description of requirements with no implementation details
 
 * Functional: The system shall do X
 * Nonfunctional: The system shall be Y, or some aspect of the system should be Y
+* Related Metrics (if applicable): The value was < 50, which caused this requirements
 
 (WHAT) Implementation:
 
