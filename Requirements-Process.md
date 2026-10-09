@@ -3,7 +3,7 @@
 High-level description of requirements with no implementation details
 
 ## Content
-(WHO) Stakeholder(s): Dr. Hill
+(WHO) Stakeholder(s): Who is this change being caused by?
 
 (WHY) Requirements:
 
