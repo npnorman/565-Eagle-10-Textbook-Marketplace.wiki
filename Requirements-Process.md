@@ -15,6 +15,26 @@ High-level description of requirements with no implementation details
 
 * Z
 
+<details>
+<summary>View in code format</summary>
+
+
+```
+## Content
+(WHO) Stakeholder(s): 
+
+(WHY) Requirements:
+
+* Functional: 
+* Nonfunctional: 
+* Related Metrics (if applicable): 
+
+(WHAT) Implementation:
+
+* 
+```
+</details>
+
 # Requirements Creation
 1. Use the requirements format to make a GitHub Issue
 2. Link a branch to the Issue before starting work on that branch
