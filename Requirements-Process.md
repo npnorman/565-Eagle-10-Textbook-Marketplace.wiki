@@ -18,9 +18,7 @@ High-level description of requirements with no implementation details
 <details>
 <summary>View in code format</summary>
 
-
 ```
-## Content
 (WHO) Stakeholder(s): 
 
 (WHY) Requirements:
